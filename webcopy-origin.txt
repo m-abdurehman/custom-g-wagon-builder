@@ -1,0 +1,624 @@
+Uri: https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.10/jquery.mask.js?ver=6.8.3
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\ajax\libs\jquery.mask\1.14.10\jquery.mask.js
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css?family=Exo:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic&subset=latin,latin-ext&display=swap
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\css-1
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800&subset=latin,latin-ext&display=swap
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\css
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t00UBWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t00UBWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t040BWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t040BWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t040FWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t040FWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0BEdWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t0BEdWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0PUdWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t0PUdWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0SkdWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t0SkdWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0vUBWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t0vUBWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0Y0BWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t0Y0BWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0Y0dWN3Yo.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UafrEtFpBISdmSt-MY2ehbO95t0Y0dWN3Yo.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4g03OwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4g03OwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4lM2OwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4lM2OwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4lM3OwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4lM3OwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4mE3OwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4mE3OwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4o0wOwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4o0wOwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4rQwOwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4rQwOwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4tM3OwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4tM3OwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4tMwOwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4tMwOwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4vowOwpmPg.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\exo\v25\4UaZrEtFpBI4f1ZSIK9d4LjJ4vowOwpmPg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWV4exQ.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjWV4exQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4exQ.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkWV4exQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWV4exQ.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWV4exQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4exQ.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjWV4exQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWV4exQ.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjWV4exQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4uaVc.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1x4uaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVc.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1x4uaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4uaVc.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1x4uaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVc.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0B4uaVc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVc.ttf
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\s\opensans\v44\memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVc.ttf
+Content Type: font/ttf
+
+Uri: https://js.hs-scripts.com/47267233.js?integration=WordPress&ver=11.3.5
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\47267233.js
+Content Type: application/javascript
+
+Uri: https://js.hsforms.net/forms/embed/v2.js
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\forms\embed\v2.js
+Content Type: application/javascript
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/06ccf4fe7da7c69df6629a5b51232830.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\06ccf4fe7da7c69df6629a5b51232830.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/0d5688f8e4b97c2adda9e35f8a958af7.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\0d5688f8e4b97c2adda9e35f8a958af7.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/134c16a2a2f3e4cb89ff91763da7001f.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\134c16a2a2f3e4cb89ff91763da7001f.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/1b3271ecaab42593b7a63723d4965236.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\1b3271ecaab42593b7a63723d4965236.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/4cddbc7bb9e62c56a4dc4b1202aee479.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\4cddbc7bb9e62c56a4dc4b1202aee479.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/9728ddadb795cd55cac2d8865ab9f9bf.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\9728ddadb795cd55cac2d8865ab9f9bf.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/a2d71a7bb0b92ac426337d50727b4bc9.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\a2d71a7bb0b92ac426337d50727b4bc9.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/dd4a3823cd0a40928a958ae370094050.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\dd4a3823cd0a40928a958ae370094050.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/e525795c3cec9b1853f22ce912960527.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\e525795c3cec9b1853f22ce912960527.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/themes/divi-child/generated_images/e702e4a0614e18fc23ad0d183f3d58a6.jpg
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\themes\divi-child\generated_images\e702e4a0614e18fc23ad0d183f3d58a6.jpg
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/09/RecCarPaint_16_MeringueYellow0042-1.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\09\RecCarPaint_16_MeringueYellow0042-1.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/09/RecCarPaint_25_Moonstone.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\09\RecCarPaint_25_Moonstone.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/09/RecCarPaint_4_Mojave_UPDATED.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\09\RecCarPaint_4_Mojave_UPDATED.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/09/RecCarPaint_7_SinteredBronze0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\09\RecCarPaint_7_SinteredBronze0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/09/Shared_Environment_Shop-2.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\09\Shared_Environment_Shop-2.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/09/Shared_Environment_Shop-3.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\09\Shared_Environment_Shop-3.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/09/Shared_Environment_Shop-4.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\09\Shared_Environment_Shop-4.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/09/Shared_Environment_Shop-5.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\09\Shared_Environment_Shop-5.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_10_EMCWhite0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_10_EMCWhite0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_11_Sahara0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_11_Sahara0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_12_CardinalRed0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_12_CardinalRed0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_13_RubilliteRed0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_13_RubilliteRed0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_14_EMCOrange0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_14_EMCOrange0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_15_SolarBeamYellow0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_15_SolarBeamYellow0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_17_EMCRacingGreen0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_17_EMCRacingGreen0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_18_-VerdePallido.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_18_-VerdePallido.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_19_GulfBlue0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_19_GulfBlue0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_1_Obsidian0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_1_Obsidian0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_20_VerdeMedio0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_20_VerdeMedio0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_21_ChinaBlue.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_21_ChinaBlue.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_22_BlueElectrico.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_22_BlueElectrico.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_23_MidnightBlue.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_23_MidnightBlue.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_24_BorniteMetallic.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_24_BorniteMetallic.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_26_Viola.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_26_Viola.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_2_Platinum0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_2_Platinum0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_4_Vesuvio0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_4_Vesuvio0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_6_Chalk0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_6_Chalk0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_8_MysticBrown0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_8_MysticBrown0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2024/10/RecCarPaint_9_AplineWhite0042.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2024\10\RecCarPaint_9_AplineWhite0042.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/06/Angle_10_Env.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\06\Angle_10_Env.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/06/Angle_8_Env.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\06\Angle_8_Env.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/06/Thumbnail_Black.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\06\Thumbnail_Black.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_AverageGreen.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_AverageGreen.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_DesignoNight.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_DesignoNight.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_MonzaGray-1.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_MonzaGray-1.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_NardoGray.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_NardoGray.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Nato.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Nato.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_WhiteMagno-copy.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_WhiteMagno-copy.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2026/01/New_Logo_01.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2026\01\New_Logo_01.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2026/01/New_Logo_02.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2026\01\New_Logo_02.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2026/01/New_Logo_07.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2026\01\New_Logo_07.png
+Content Type: image/webp
+
+Uri: https://sp-ao.shortpixel.ai/client/to_webp,q_lossless,ret_img/https:/www.expeditionmotorcompany.com/wp-content/uploads/2026/01/New_Logo_09.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\client\to_webp,q_lossless,ret_img\https\www.expeditionmotorcompany.com\wp-content\uploads\2026\01\New_Logo_09.png
+Content Type: image/webp
+
+Uri: https://www.expeditionmotorcompany.com/comments/feed/
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\comments\feed\index.htm
+Content Type: application/rss+xml
+
+Uri: https://www.expeditionmotorcompany.com/custom-g-wagon-wolf-builder/
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\custom-g-wagon-wolf-builder\index.htm
+Content Type: text/html
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/et-cache/70633/et-divi-dynamic-70633.css?x55906&ver=1770668133
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\et-cache\70633\et-divi-dynamic-70633.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/plugins/auto-image-alt/js/auto_image_alt.js?x55906&ver=1.1
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\plugins\auto-image-alt\js\auto_image_alt.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/plugins/contact-form-7/includes/css/styles.css?x55906&ver=6.0.6
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\plugins\contact-form-7\includes\css\styles.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/plugins/contact-form-7/includes/js/index.js?x55906&ver=6.0.6
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\plugins\contact-form-7\includes\js\index.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?x55906&ver=6.0.6
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\plugins\contact-form-7\includes\swv\js\index.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/plugins/duracelltomi-google-tag-manager/dist/js/gtm4wp-contact-form-7-tracker.js?x55906&ver=1.20.3
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\plugins\duracelltomi-google-tag-manager\dist\js\gtm4wp-contact-form-7-tracker.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/plugins/international-telephone-input-with-flags-and-dial-codes/assets/vendor/css/intlTelInput.min.css?x55906&ver=6.8.3
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\plugins\international-telephone-input-with-flags-and-dial-codes\assets\vendor\css\intlTelInput.min.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/plugins/international-telephone-input-with-flags-and-dial-codes/assets/vendor/js/intlTelInput-jquery.min.js?x55906&ver=1.0.1
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\plugins\international-telephone-input-with-flags-and-dial-codes\assets\vendor\js\intlTelInput-jquery.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/plugins/sassy-social-share/public/css/sassy-social-share-public.css?x55906&ver=3.3.73
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\plugins\sassy-social-share\public\css\sassy-social-share-public.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/assets/css/app-red.css?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\assets\css\app-red.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/assets/css/app.css?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\assets\css\app.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/assets/img/RearInwardThumbnail.png?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\assets\img\RearInwardThumbnail.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/assets/img/top-cat-arrow.svg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\assets\img\top-cat-arrow.svg
+Content Type: image/svg+xml
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/assets/img/top-cat-close.svg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\assets\img\top-cat-close.svg
+Content Type: image/svg+xml
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/assets/swiper/swiper-bundle.min.css?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\assets\swiper\swiper-bundle.min.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/assets/swiper/swiper-bundle.min.js?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\assets\swiper\swiper-bundle.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/js/builder-v2-final.js?x55906&ver=1769547604
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\js\builder-v2-final.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/js/builder.js?x55906&v=1770668219
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\js\builder.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/js/custom-script.js?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\js\custom-script.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/js/lilo-custom-scripts.js?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\js\lilo-custom-scripts.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/l-assets/css/main.css?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\l-assets\css\main.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/lib/tooltip-lib/popper.min.js?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\lib\tooltip-lib\popper.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/lib/tooltip-lib/tippy-bundle.umd.min.js?x55906&ver=1770668173
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\lib\tooltip-lib\tippy-bundle.umd.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_1.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_1.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_10.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_10.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_2.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_2.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_3.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_3.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_4.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_4.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_5.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_5.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_6.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_6.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_7.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_7.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_8.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_8.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/slider_thumbs/Angle_9.jpg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\slider_thumbs\Angle_9.jpg
+Content Type: image/jpeg
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/divi-child/style.css?x55906&ver=4.27.4
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\divi-child\style.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/Divi/core/admin/js/common.js?x55906&ver=4.27.4
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\Divi\core\admin\js\common.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/Divi/includes/builder/styles/images/preloader.gif
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\Divi\includes\builder\styles\images\preloader.gif
+Content Type: image/gif
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/themes/Divi/js/scripts.min.js?x55906&ver=4.27.4
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\themes\Divi\js\scripts.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/02/EMC-Custom-G-Wagon-Builder.png?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\02\EMC-Custom-G-Wagon-Builder.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_Asteroth-480x320.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_Asteroth-480x320.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_Asteroth-980x653.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_Asteroth-980x653.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_Asteroth.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_Asteroth-1.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_Asteroth.png?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_Asteroth.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_NomadConvoy-480x320.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_NomadConvoy-480x320.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_NomadConvoy-980x653.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_NomadConvoy-980x653.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_NomadConvoy.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_NomadConvoy-1.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_NomadConvoy.png?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_NomadConvoy.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_Racer-480x320.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_Racer-480x320.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_Racer-980x653.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_Racer-980x653.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_Racer.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_Racer-1.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_Racer.png?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_Racer.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_TrianglesEMC-480x320.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_TrianglesEMC-480x320.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_TrianglesEMC-980x653.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_TrianglesEMC-980x653.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_TrianglesEMC.png
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_TrianglesEMC-1.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2025/10/Thumbnail_Fix_Wheels_TrianglesEMC.png?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2025\10\Thumbnail_Fix_Wheels_TrianglesEMC.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2026/01/Text-White-1.svg?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2026\01\Text-White-1.svg
+Content Type: image/svg+xml
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2026/02/EMC-Wolf-Logo-White-150x150.png?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2026\02\EMC-Wolf-Logo-White-150x150.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-content/uploads/2026/02/EMC-Wolf-Logo-White-300x300.png?x55906
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-content\uploads\2026\02\EMC-Wolf-Logo-White-300x300.png
+Content Type: image/png
+
+Uri: https://www.expeditionmotorcompany.com/wp-includes/css/dist/block-library/style.min.css?x55906&ver=6.8.3
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-includes\css\dist\block-library\style.min.css
+Content Type: text/css
+
+Uri: https://www.expeditionmotorcompany.com/wp-includes/js/dist/hooks.min.js?x55906&ver=4d63a3d491d11ffd8ac6
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-includes\js\dist\hooks.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-includes/js/dist/i18n.min.js?x55906&ver=5e580eb46a90c2b997e6
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-includes\js\dist\i18n.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-includes/js/jquery/jquery-migrate.min.js?x55906&ver=3.4.1
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-includes\js\jquery\jquery-migrate.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-includes/js/jquery/jquery.min.js?x55906&ver=3.7.1
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-includes\js\jquery\jquery.min.js
+Content Type: application/x-javascript
+
+Uri: https://www.expeditionmotorcompany.com/wp-json/
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-json\index.htm
+Content Type: application/json
+
+Uri: https://www.expeditionmotorcompany.com/wp-json/oembed/1.0/embed?url=https:%2F%2Fwww.expeditionmotorcompany.com%2Fcustom-g-wagon-wolf-builder%2F
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: https://www.expeditionmotorcompany.com/wp-json/oembed/1.0/embed?url=https:%2F%2Fwww.expeditionmotorcompany.com%2Fcustom-g-wagon-wolf-builder%2F&format=xml
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: https://www.expeditionmotorcompany.com/wp-json/wp/v2/pages/70633
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\wp-json\wp\v2\pages\70633
+Content Type: application/json
+
+Uri: https://www.expeditionmotorcompany.com/xmlrpc.php?rsd
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\xmlrpc.php
+Content Type: text/xml
+
+Uri: https://www.facebook.com/tr?id=554633718354253&ev=PageView&noscript=1
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\tr
+Content Type: text/plain
+
+Uri: https://www.google.com/recaptcha/api.js?render=6LdIuG0oAAAAADV4b8ZDjAubGWQhPydgS7eTG4Dx
+File Name: C:\Downloaded Web Sites\www.expeditionmotorcompany.com\recaptcha\api.js
+Content Type: text/javascript
+

@@ -1,0 +1,126 @@
+﻿@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t040FWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0Y0BWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0vUBWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t040BWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t00UBWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0PUdWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0BEdWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0Y0dWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(s/exo/v25/4UafrEtFpBISdmSt-MY2ehbO95t0SkdWN3Yo.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4lM2OwpmPg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4tM3OwpmPg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4g03OwpmPg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4lM3OwpmPg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4mE3OwpmPg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4o0wOwpmPg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4rQwOwpmPg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4tMwOwpmPg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Exo';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(s/exo/v25/4UaZrEtFpBI4f1ZSIK9d4LjJ4vowOwpmPg.ttf) format('truetype');
+}
